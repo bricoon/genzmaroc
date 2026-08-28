@@ -1,3 +1,73 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  
+  body {
+    @apply bg-white text-gray-900 antialiased;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  }
+
+  h1 {
+    @apply text-3xl md:text-4xl lg:text-5xl font-light tracking-tight;
+  }
+
+  h2 {
+    @apply text-2xl md:text-3xl font-light tracking-tight;
+  }
+
+  h3 {
+    @apply text-xl md:text-2xl font-light;
+  }
+
+  p {
+    @apply text-gray-600 leading-relaxed;
+  }
+
+  a {
+    @apply transition-colors duration-200;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section {
+    @apply py-12 md:py-16 lg:py-20;
+  }
+
+  .card {
+    @apply bg-white border border-gray-100 rounded-xl p-6 md:p-8 
+           shadow-sm hover:shadow-md transition-shadow duration-300;
+  }
+
+  .btn-primary {
+    @apply inline-block bg-blue-600 text-white px-6 py-3 rounded-lg 
+           hover:bg-blue-700 transition-colors duration-200 
+           font-medium text-sm md:text-base;
+  }
+
+  .btn-secondary {
+    @apply inline-block bg-gray-100 text-gray-900 px-6 py-3 rounded-lg 
+           hover:bg-gray-200 transition-colors duration-200 
+           font-medium text-sm md:text-base;
+  }
+
+  .btn-discord {
+    @apply inline-block bg-[#5865F2] text-white px-4 py-2 rounded-lg 
+           hover:bg-[#4752C4] transition-colors duration-200 
+           text-sm font-medium;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -5,4 +5,12 @@ export default defineConfig({
   integrations: [tailwind({
     applyBaseStyles: false,
   })],
+  output: 'server',
+  vite: {
+    resolve: {
+      alias: {
+        alpinejs: 'alpinejs',
+      },
+    },
+  },
 });

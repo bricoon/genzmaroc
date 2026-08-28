@@ -1,0 +1,44 @@
+---
+export interface Props {
+  title?: string;
+  description?: string;
+}
+
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import AlpineScript from '../components/AlpineScript.astro';
+import '../styles/global.css';
+
+const { title = "GenZMaroc", description = "منصة الشباب المغربي" } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="ar" class="h-full" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    
+    <!-- HTMX -->
+    <script src="https://unpkg.com/htmx.org@2.0.2/dist/htmx.min.js"></script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body class="min-h-full flex flex-col" hx-boost="true">
+    <!-- Header -->
+    <Header />
+
+    <!-- Main Content -->
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <!-- Footer -->
+    <Footer />
+    
+    <!-- Alpine.js -->
+    <AlpineScript />
+  </body>
+</html>

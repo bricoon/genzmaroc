@@ -1,0 +1,44 @@
+---
+import { navigation } from "../data/navigation.js";
+const footerItems = navigation.footer;
+---
+
+<footer class="bg-gray-900 text-white py-8 mt-auto">
+  <div class="container text-center">
+    <!-- Message -->
+    <p class="text-lg mb-6 text-gray-300">نسعى لبناء مغرب أفضل</p>
+
+    <!-- Footer Links -->
+    <div class="flex flex-wrap justify-center gap-6 mb-6">
+      {
+        footerItems.map((item) => (
+          <a
+            href={item.url}
+            class="text-gray-400 hover:text-white transition-colors duration-200"
+          >
+            {item.name}
+          </a>
+        ))
+      }
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="border-t border-gray-700 pt-4">
+      <div class="text-sm text-gray-400 text-center space-y-2">
+        <div>
+          made by <a
+            href="https://www.youtube.com/ni9ash"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-blue-400 hover:text-blue-300 transition-colors font-medium"
+          >
+            NiQash
+          </a>
+        </div>
+        <div class="text-xs text-gray-500">
+          GenZMaroc 2026 - الشعب، الحرية، السيادة
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

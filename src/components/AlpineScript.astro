@@ -1,0 +1,16 @@
+<script>
+  import Alpine from 'alpinejs';
+  
+  // Only initialize once
+  if (!window.__ALPINE_INITIALIZED__) {
+    window.__ALPINE_INITIALIZED__ = true;
+    window.Alpine = Alpine;
+    
+    // Start Alpine
+    Alpine.start();
+    
+    console.log('Alpine.js initialized successfully');
+  } else {
+    console.log('Alpine.js already initialized, skipping duplicate');
+  }
+</script>
